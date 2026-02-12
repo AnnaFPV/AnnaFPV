@@ -1,4 +1,4 @@
-# Hi, I'm Anna Flávia 👋
+# Hi, I'm Anna Flávia
 
 Chemical Technician and Bachelor's student in Chemistry, currently transitioning into Data Analysis.
 
@@ -6,7 +6,7 @@ I am building a professional path that combines strong technical-scientific know
 
 ---
 
-## 🔬 Background
+## Background
 
 - Technical background in Chemistry
 - Experience with laboratory routines and industrial processes
@@ -14,7 +14,7 @@ I am building a professional path that combines strong technical-scientific know
 
 ---
 
-## 📊 Currently Learning
+## Currently Learning
 
 - SQL (SELECT, WHERE, GROUP BY, JOIN)
 - Relational databases fundamentals
@@ -23,7 +23,7 @@ I am building a professional path that combines strong technical-scientific know
 
 ---
 
-## 🎯 Career Objective
+## Career Objective
 
 To integrate Chemistry and Data Analysis in order to:
 
@@ -34,7 +34,7 @@ To integrate Chemistry and Data Analysis in order to:
 
 ---
 
-## 🛠 Tools (in progress)
+## Tools (in progress)
 
 - SQL  
 - Excel  
@@ -43,6 +43,6 @@ To integrate Chemistry and Data Analysis in order to:
 
 ---
 
-## 📌 This GitHub
+## This GitHub
 
 This space documents my learning journey in Data Analysis and future portfolio projects combining science and data.
